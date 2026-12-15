@@ -1,4 +1,4 @@
-FROM python:3.15.2
+FROM python:3.15.3
 
 ARG POETRY_VERSION=1.0
 
